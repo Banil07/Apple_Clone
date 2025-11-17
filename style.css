@@ -1,0 +1,189 @@
+@font-face {
+    font-family: apple;
+    src: url(./sf-pro-display_regular\ \(1\).woff2);
+}
+@font-face {
+    font-family: reg;
+    src: url(./Poppins-Regular.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color:#F5F5F7;
+}
+#nav{
+    height: 8%;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+}
+#nav a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    gap: 10px;
+    font-weight: 400;
+    font-style: reg;
+}
+#center{
+    height: 90%;
+    width: 100%;
+    /* background-color: rgb(0, 0, 0); */
+    background-color: #F5F5F7;
+    background-image: url(./iphone17pro.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+#center h1{
+    font-size: 45px;
+    font-family: apple;
+}
+#center h4{
+    font-size: 22px;
+    font-weight: 300;
+}
+#btns{
+    padding: 16px;
+}
+button{
+    padding: 10px 15px;
+    border-radius: 50px;
+    background-color: rgb(31, 74, 216);
+    font-size: 16px;
+    color: white;
+    border: none;
+    margin-left: 8px;
+}
+#btns #btn2{
+    background-color: transparent;
+    border: 2px solid rgb(43, 43, 190);
+    color: rgb(20, 20, 227);
+}
+#btns #btn2:hover{
+    background-color: #1f4ad8;
+    color: white;
+}
+#i-air{
+    height: 90%;
+    width: 100%;
+    background-color: rgb(230, 230, 179);
+    background-image: url(./iphone_air.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 38px;
+}
+#i-air>h1{
+    font-size: 45px;
+    font-family: apple;
+}
+#i-air #p-des{
+    padding: 10px;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+#airpod{
+    height: 94%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 26px;
+    gap: 15px;
+}
+#air-left{
+    height: 620px;
+    width: 50%;
+    background-color: #F5F5F7;
+    background-image: url(./iphone_cover.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 22px;
+}
+#air-right{
+    height: 620px;
+    width: 50%;
+    background-color: #F5F5F7;
+    background-image: url(./airbods.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 22px;
+}
+#airpod>h1{
+    font-size: 45px;
+    font-family: apple;
+}
+#airpod #air-desc{
+    font-size: 22px;
+    padding-top: 8px;
+    padding-bottom: 2px;
+}
+#airpod #air-desc2{
+    font-size: 20px;
+    width: 60%;
+    margin-left: 122px;
+    padding-top: 8px;
+}
+
+
+#i-watch{
+    height: 94%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 26px;
+    gap: 15px;
+}
+#w-left{
+    height: 620px;
+    width: 50%;
+    background-color: #F5F5F7;
+    background-image: url(./iwatch.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 22px;
+}
+#w-right{
+    height: 620px;
+    width: 50%;
+    background-color: #F5F5F7;
+    background-image: url(./icloud.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 22px;
+}
+#i-watch>h1{
+    font-size: 45px;
+    font-family: apple;
+}
+#i-watch #watch-desc{
+    font-size: 22px;
+    padding-top: 8px;
+    padding-bottom: 2px;
+}
+#i-watch #watch-desc2{
+    font-size: 20px;
+    width: 60%;
+    margin-left: 122px;
+    padding-top: 8px;
+}
